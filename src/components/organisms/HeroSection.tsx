@@ -31,11 +31,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     showStats = true
 }) => {
     return (
-        <section className="relative min-h-[100vh] flex items-center overflow-hidden">
+        <section className="relative min-h-[100vh] flex items-center overflow-hidden pt-24 md:pt-28 lg:pt-32">
             {/* Background Image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/images/hero-bg-hospital.jpg"
+                    src="/images/healthcareplan.jpg"
                     alt="Modern Hospital Facility Render"
                     fill
                     className="object-cover"

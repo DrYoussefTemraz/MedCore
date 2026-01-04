@@ -56,7 +56,7 @@ export default function AboutPage() {
     return (
         <MainLayout>
             {/* Hero Section */}
-            <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
+            <section className="relative pt-24 pb-20 md:pt-28 lg:pt-32 lg:pb-24 overflow-hidden">
                 {/* Background Image */}
                 <div className="absolute inset-0 z-0">
                     <Image
