@@ -54,7 +54,7 @@ const team = [
 
 export default function AboutPage() {
     return (
-        <MainLayout>
+        <div>
             {/* Hero Section */}
             <section className="relative pt-24 pb-20 md:pt-28 lg:pt-32 lg:pb-24 overflow-hidden">
                 {/* Background Image */}
@@ -206,6 +206,6 @@ export default function AboutPage() {
                     </div>
                 </div>
             </section>
-        </MainLayout>
+        </div>
     );
 }

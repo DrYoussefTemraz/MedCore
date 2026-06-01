@@ -35,7 +35,7 @@ const trustedBy = [
 
 export default function HomePage() {
   return (
-    <MainLayout>
+    <div>
       {/* Hero Section */}
       <HeroSection
         title="Transform Your Healthcare Organization"
@@ -134,6 +134,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-    </MainLayout>
+    </div>
   );
 }

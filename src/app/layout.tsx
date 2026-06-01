@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { Footer, Navbar } from "@/components/organisms";
 
 export const metadata: Metadata = {
   title: "MedCore Healthcare Consulting - Strategic Solutions for Modern Healthcare",
@@ -25,8 +26,12 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
       </head>
-      <body className="antialiased" suppressHydrationWarning>
-        {children}
+      <body className="antialiased min-h-screen flex flex-col" suppressHydrationWarning>
+        <Navbar />
+        <main className="flex-1 pt-24 lg:pt-28">
+          {children}
+        </main>
+        <Footer />
       </body>
     </html>
   );
